@@ -1,4 +1,4 @@
-LINE WITHOUT A HOOK
+LINE WITHOUT A HOOK LYRICS
 
 Guess there is something, and there is nothing
 There is nothing in between
