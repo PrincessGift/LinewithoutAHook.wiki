@@ -1,5 +1,7 @@
 LINE WITHOUT A HOOK LYRICS
 
+![boy standing](https://i.scdn.co/image/ab67616d00001e02c1c685dc26868cf07dccc14e)
+
 Guess there is something, and there is nothing
 There is nothing in between
 And in my eyes, there is a tiny dancer
